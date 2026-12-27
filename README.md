@@ -1,5 +1,10 @@
 # Solana 1H Regime-Aware Momentum Bot
 
+[![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-4f6b32c7.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-4f6b32c7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-4f6b32c7)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-4f6b32c7/Yihanshiqi/makefun-solana-1h-bar/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-4f6b32c7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-4f6b32c7)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-4f6b32c7/Yihanshiqi/makefun-solana-1h-bar/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-4f6b32c7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-4f6b32c7)
+
+
 Deterministic paper-trading bot for the `u-bryanphan-solana-1h-bar-paper-4f6b32c7` (`bars-replay/v1`) competition on 1-hour Solana DEX bars (`FARTCOIN`, `JITOSOL`, `POPCAT`, `RAY`, `SOL`, `WETH`, `WIF`).
 
 ## Strategy Summary
